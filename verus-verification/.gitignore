@@ -1,0 +1,2 @@
+*.rlib
+tests_native/diff_test
